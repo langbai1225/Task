@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geek招新网站 加入我们</title>
+</head>
+<style>
+        /* 清除默认边距 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+       nav {
+  width: 98%;
+  margin: 10px auto;
+  background-color: rgba(255, 179, 38, 0.8);
+  border-radius: 999px;
+  position: fixed;
+  top: 0;
+  z-index: 999;
+  left: 1%;
+}
+        .nav-list li {
+     flex: 1; /* 各个选项平分导航宽度 */
+     text-align: center;
+     transition: 0.3s;
+ }
+        .nav-list {
+            display: flex; /* 横向排列 */
+            justify-content: space-around; /* 均匀散开 */
+            list-style: none;
+        }
+        .nav-list li a {
+            display: block;
+            padding: 18px 10px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 32px;
+        }
+        .nav-list li:hover {
+     background-color: #e63946;
+ }
+ .nav-list li:first-child {
+     border-top-left-radius: 999px;
+     border-bottom-left-radius: 999px;
+ }
+ .nav-list li:last-child {
+     border-top-right-radius: 999px;
+     border-bottom-right-radius: 999px;
+ }
+.dropdown {
+  position: relative;
+}
+.dropdown-box {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 10px;
+  border: 3px solid #ff9944;
+  background: #fff;
+  padding: 12px;
+  text-align: center;
+  border-radius: 12px;
+  z-index: 999;
+}
+.dropdown-box img {
+  width: 220px;
+  display: block;
+  margin: 0 auto 8px;
+}
+.dropdown:hover .dropdown-box {
+  display: block;
+}
+#banner-box {
+  position: relative;   /* 关键：子元素绝对定位以它为参照 */
+  width: 100%;
+  margin-top: 90px;
+}
+
+#banner-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#banner-logo {
+  position: absolute;
+  top: 10%;             /* 距离图片顶部的位置 */
+  left: 50%;
+  transform: translateX(-50%);  /* 水平居中 */
+  width: 40%;           /* 标志宽度*/
+}
+
+#banner-logo img {
+  width: 100%;
+  height: auto;
+}
+#banner-logo {
+  position: absolute;
+  top: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40%;
+  transition: transform 0.3s ease; /* 0.3秒平滑过渡 */
+}
+#banner-logo:hover {
+  transform: translateX(-50%) scale(1.15); /* 放大1.15倍，数值自己调*/
+}
+    </style>
+</head>
+<body >
+    <nav>
+  <ul class="nav-list">
+    <li class="dropdown">
+      <a href="#">Introduction <i class="fa fa-chevron-down"></i></a>
+      <div class="dropdown-box">
+        <img src="images/qrcode.jpg" alt="招新群二维码">
+        <p>极客扫码加入Geek</p>
+      </div>
+    </li>
+    <li><a href="#">About US 👤</a></li>
+    <li><a href="https://www.new-thread.com/" target="_blank">NewThread 🏠</a></li>
+    <li><a href="#">Contact Us 📞</a></li>
+    <li><a href="#">Q&A 💬</a></li>
+  </ul>
+</nav>
+<div id="banner-box">
+<img src="images/background_Homepage.png" alt="背景图" style="width: 100%; height: auto;">
+<div id="banner-logo">
+    <img src="images/decoration_Geek.png" alt="标志">
+  </div>
+</div>
+<div style="position: absolute; top: 12%; left: 50%; transform: translateX(-50%); width: 40%; transition: transform 0.3s ease;">
+</div>
+  <div style="position: relative;">
+  <img src="images/decoration_Transition.png" alt="标志" style="width: 100%; height: auto;">
+  <div style="
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-size: 48px;
+    color: #350b5c;
+    font-weight: 700;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  ">
+    Introduction
+    <span style="
+      width: 14px;
+      height: 14px;
+      border-style: solid;
+      border-width: 0 3px 3px 0;
+      border-color: #350b5c;
+      transform: rotate(45deg);
+    "></span>
+  </div>
+</div>
+<div style="
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 30px;
+  border: 2px solid #aaa;
+  border-radius: 20px;
+  background: #fff;
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  box-sizing: border-box;
+">
+  <!-- 左侧文字区域 -->
+  <div style="flex: 1;">
+    <h2 style="font-size: 48px; margin:0 0 16px 0; font-weight:bold;">开发程序猿</h2>
+    <p style="font-size: 36px; color:#4477dd; margin:0 0 24px 0;">“Stay Hungry, Stay Foolish”</p>
+    <p style="font-size:22px; line-height:1.6; margin:0 0 16px 0;">
+前端：前端开发是创建Web或app视觉界面呈现给用户的过程通过HTML，CSS及JavaScript以及衍生出来的各种技术、框架、解决方案，实现互联网产品的用户界面交互。
+    </p>
+    <p style="font-size:22px; line-height:1.6; margin:0;">
+后端：通常也称服务器端开发。不对用户显示,负责处理前端的请求，进行逻辑处理和数据交互。 客户端: 移动应用开发是为了小型、无线计算设备编写软件的流程和程序的集合，例如智能手机或平板电脑。
+    </p>
+  </div>
+  <!-- 右侧图片，路径改成你这个文件名 -->
+  <div style="flex-shrink: 0;">
+    <img src="images/Geek_Programmer.png" alt="程序猿插画" style="width:320px;">
+  </div>
+</div>
+<!-- 产品经理卡片｜图左 文字右 -->
+<div style="
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 30px;
+  border: 2px solid #aaa;
+  border-radius: 20px;
+  background: #fff;
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  box-sizing: border-box;
+">
+  <div style="flex-shrink: 0;">
+    <img src="images/Geek_PM.png" alt="产品经理插画" style="width:280px;">
+  </div>
+  <div style="flex: 1;">
+    <h2 style="font-size: 36px; margin:0 0 16px 0; font-weight:bold;">产品经理</h2>
+    <p style="font-size: 22px; color:#d64fb8; margin:0 0 20px 0;">"好的软件的特征是,明明没用过，但总觉得用过似的。"</p>
+    <p style="font-size:20px; line-height:1.6; margin:0;">
+PM是针对某一项或是某一类的产品进行规划和管理的人员。PM需要拥有缜密的产品逻辑思维，研究用户心理，负责产品的整个生命周期。PM参与产品的UI和交互设计，为设计和开发确定产品原型，能够将产品变得有个性，操作变得舒适简单、自由。PM需要一定的文档能力和沟通能力，能够在团队合作的过程中跟各个角色进行有效沟通。
+    </p>
+  </div>
+</div>
+
+<!-- 游戏开发卡片｜文字左 图右 -->
+<div style="
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 30px;
+  border: 2px solid #aaa;
+  border-radius: 20px;
+  background: #fff;
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  box-sizing: border-box;
+">
+  <div style="flex: 1;">
+    <h2 style="font-size: 36px; margin:0 0 16px 0; font-weight:bold;">游戏开发</h2>
+    <p style="font-size: 22px; color:#27b8b0; margin:0 0 20px 0;">"TECH OTAKUS SAVE THE WORLD"</p>
+    <p style="font-size:20px; line-height:1.6; margin:0;">
+对游戏开发的热爱和追求，使我们相聚于此。涉及计算机图形学的学习，我们使用物理模拟引擎Unity开发我们所追求的世界，一个故事，一个角色，在我们的世界里改变现实，创造新的可能，我们参与，我们改变，我们创造...
+    </p>
+  </div>
+  <div style="flex-shrink: 0;">
+    <img src="images/Geek_Game.png" alt="游戏开发插画" style="width:280px;">
+  </div>
+</div>
+<section style="
+  width: 90%;
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 50px 30px 40px;
+  border: 3px solid #888;
+  border-radius: 18px;
+  background: #fcfaf3;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+">
+  <!-- 四角斜条 全部放平，无旋转 -->
+  <img src="images/decoration_Decoration.png" alt="角装饰" style="
+    position: absolute;
+    top: -18px;
+    left: -28px;
+    width: 150px;
+    z-index: 3;
+    pointer-events: none;
+  ">
+  <img src="images/decoration_Decoration.png" alt="角装饰" style="
+    position: absolute;
+    top: -18px;
+    right: -28px;
+    width: 150px;
+    z-index: 3;
+    pointer-events: none;
+  ">
+  <img src="images/decoration_Decoration.png" alt="角装饰" style="
+    position: absolute;
+    bottom: -18px;
+    left: -28px;
+    width: 150px;
+    z-index: 3;
+    pointer-events: none;
+  ">
+  <img src="images/decoration_Decoration.png" alt="角装饰" style="
+    position: absolute;
+    bottom: -18px;
+    right: -28px;
+    width: 150px;
+    z-index: 3;
+    pointer-events: none;
+  ">
+
+  <h2 style="
+    text-align: center;
+    font-size: 44px;
+    color: #777;
+    margin: 0 0 40px 0;
+    font-weight: normal;
+    letter-spacing: 2px;
+  ">
+    About Us <span style="display:inline-block; margin-left:10px; color:#555;">ⓘ</span>
+  </h2>
+
+  <div style="
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+  ">
+    <div style="
+width: 260px;
+padding: 30px 20px;
+border: 3px solid #9c27b0;
+border-radius: 24px;
+text-align: center;
+background: #fff;
+box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+"
+onmouseover="this.style.transform='scale(0.96)'; this.style.boxShadow='0 10px 24px rgba(156, 39, 176, 0.18)'"
+onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 14px rgba(0, 0, 0, 0.06)'">
+<img src="images/about_Speech.png" alt="Speech" style="width: 110px; margin-bottom:14px;">
+<h3 style="margin:0 0 16px 0; color:#666; font-size:22px;">Speech</h3>
+<p style="font-size:15px; line-height:1.7; color:#333; text-align:left; margin:0;">
+每周我们会举行一次技术例会，用来汇报我们的学习内容，供成员之间交流学习。
+</p>
+</div>
+    <div style="
+      width: 260px;
+      padding: 30px 20px;
+      border: 3px solid #9c27b0;
+      border-radius: 24px;
+      text-align: center;
+      background: #fff;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+    "onmouseover="this.style.transform='scale(0.96)'; this.style.boxShadow='0 10px 24px rgba(156, 39, 176, 0.18)'"
+onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 14px rgba(0, 0, 0, 0.06)'">
+      <img src="images/about_Diversity.png" alt="Diversity" style="width: 110px; margin-bottom:14px;">
+      <h3 style="margin:0 0 16px 0; color:#666; font-size:22px;">Diversity</h3>
+      <p style="font-size:15px; line-height:1.7; color:#333; text-align:left; margin:0;">
+        多元化是我们的特色。在这里，你可以拥有多种方向选择，前后端、安全、AI、产品/设计、游戏等。
+      </p>
+    </div>
+    <div style="
+      width: 260px;
+      padding: 30px 20px;
+      border: 3px solid #9c27b0;
+      border-radius: 24px;
+      text-align: center;
+      background: #fff;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+    "onmouseover="this.style.transform='scale(0.96)'; this.style.boxShadow='0 10px 24px rgba(156, 39, 176, 0.18)'"
+onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 14px rgba(0, 0, 0, 0.06)'">
+      <img src="images/about_Time.png" alt="30+H" style="width: 110px; margin-bottom:14px;">
+      <h3 style="margin:0 0 16px 0; color:#666; font-size:22px;">30+ H</h3>
+      <p style="font-size:15px; line-height:1.7; color:#333; text-align:left; margin:0;">
+        耐心、毅力是我们必备的品质，每周我们会至少花30小时在实验室中，以保证技术的精进。
+      </p>
+    </div>
+  </div>
+
+  <img src="images/decoration_Butterfly.png" alt="蝴蝶" style="
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    width: 120px;
+    z-index: 2;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+  ">
+</section>
+<section style="
+  width: 90%;
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 50px 40px;
+  border: 4px solid #009688;
+  border-radius: 16px;
+  background: #ffffff;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+">
+  <!-- 标题上方树叶 decoration_Leaves -->
+  <img src="images/decoration_Leaves.png" alt="树叶" style="
+    position:absolute;
+    top:15px;
+    left:22%;
+    width:70px;
+    z-index:2;
+    pointer-events:none;
+  ">
+  <!-- 右侧树干 decoration_Tree -->
+  <img src="images/decoration_Tree.png" alt="树干" style="
+    position:absolute;
+    top:0;
+    right:0;
+    height:100%;
+    width:170px;
+    object-fit:contain;
+    z-index:1;
+    pointer-events:none;
+  ">
+  <!-- 左下角瓢虫 decoration_Ladybug -->
+  <img src="images/decoration_Ladybug.png" alt="瓢虫" style="
+    position:absolute;
+    bottom:0px;
+    left:10px;
+    width:110px;
+    z-index:2;
+    pointer-events:none;
+  ">
+  <!-- 蚂蚱草叶 decoration_TreeWithSomething -->
+  <img src="images/decoration_TreeWithSometing.png" alt="蚂蚱草叶" style="
+    position:absolute;
+    top:0%;
+    left:25px;
+    width:200px;
+    z-index:2;
+    pointer-events:none;
+  ">
+  <!-- 右下角变色龙 decoration_Chameleon -->
+  <img src="images/decoration_Chameleon.png" alt="变色龙" style="
+    position:absolute;
+    bottom:12px;
+    right:120px;
+    width:260px;
+    z-index:2;
+    pointer-events:none;
+  ">
+
+  <h2 style="
+    text-align:center;
+    font-size:52px;
+    color:#37474f;
+    margin:0 0 35px 0;
+    font-weight:normal;
+  ">
+    Contact Us 📞
+  </h2>
+
+  <div style="max-width:750px; margin:0 auto 30px;">
+    <p style="font-size:20px; line-height:1.8; color:#222; margin:14px 0;">
+      • 热爱计算机，具有geek精神，喜欢DIY，动手能力较强
+    </p>
+    <p style="font-size:20px; line-height:1.8; color:#222; margin:14px 0;">
+      • 有编程/算法/硬件基础为佳(有作品可附上)
+    </p>
+    <p style="font-size:20px; line-height:1.8; color:#222; margin:14px 0;">
+      • 有足够的空余时间，热爱思考，对事物有自己的见解
+    </p>
+  </div>
+
+  <p style="
+    max-width:750px;
+    margin:0 auto 45px;
+    font-size:17px;
+    line-height:1.6;
+    color:#666;
+  ">
+    ps:非新思路统招只有通过发送邮件自我介绍后，收到邮件回执后才会被允许进群,在读学生,都可邮件到newthread_geek@outlook.com报名加入.(信中需备注个人基本信息以及意向方向,此招新活动为长期招新)
+  </p>
+
+  <div style="
+    display:flex;
+    gap:24px;
+    justify-content:center;
+    flex-wrap:wrap;
+  ">
+    <a href="#" style="
+      background:#28a745;
+      color:white;
+      padding:10px 30px;
+      border-radius:999px;
+      font-size:18px;
+      text-decoration:none;
+      display:flex;
+      align-items:center;
+      gap:8px;
+    ">QQ-Group 🐧</a>
+    <a href="mailto:newthread_geek@outlook.com" style="
+      background:#28a745;
+      color:white;
+      padding:10px 30px;
+      border-radius:999px;
+      font-size:18px;
+      text-decoration:none;
+      display:flex;
+      align-items:center;
+      gap:8px;
+    ">E-mail ✉</a>
+    <a href="https://www.bilibili.com/video/BV1hq4y1s7VH/?spm_id_from=333.337.search-card.all.click" target="_blank" style="
+      background:#28a745;
+      color:white;
+      padding:10px 30px;
+      border-radius:999px;
+      font-size:18px;
+      text-decoration:none;
+      display:flex;
+      align-items:center;
+      gap:8px;
+    ">Github ♻</a>
+  </div>
+</section>
+<section style="
+  width: 90%;
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 40px 40px 50px;
+  border: 3px solid #42a5f5;
+  border-radius: 18px;
+  background-image: url('images/background_QA.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+">
+  <h2 style="
+    text-align:center;
+    font-size:48px;
+    color:#222;
+    margin:0 0 40px 0;
+    padding-top:12px;
+    font-weight:normal;
+  ">
+    More Questions 💬
+  </h2>
+  <style>
+    .faq-question {
+      cursor: pointer;
+      font-weight: 500;
+      font-size: 19px;
+      transition: font-size 0.25s ease;
+    }
+    .faq-question:hover {
+      font-size: 21px;
+    }
+  </style>
+  <div style="
+    max-width:760px;
+    margin:0 auto;
+    line-height:1.8;
+    color:#222;
+  ">
+    <div class="faq-item" style="margin-bottom:16px;">
+      <div class="faq-question" onclick="toggleFaq(this)">1.什么是Geek(极客)？Geek精神又是什么？</div>
+      <div class="faq-ans" style="display:none; padding:10px 12px; margin-top:6px; font-size:17px; background-color:rgba(160, 210, 255, 0.55); border-radius:8px;">拥有好奇之心，改变之力，爱钻研，能折腾。</div>
+    </div>
+    <div class="faq-item" style="margin-bottom:16px;">
+      <div class="faq-question" onclick="toggleFaq(this)">2.招新是安排在什么时间？</div>
+      <div class="faq-ans" style="display:none; padding:10px 12px; margin-top:6px; font-size:17px; background-color:rgba(160, 210, 255, 0.55); border-radius:8px;">按照惯例，正式招新时间一般是在9月下旬~10月上旬，不过今年会有一些改动，笔试地点一般在9号教学楼。如果想要了解我们，可以加入我们的QQ群，招新具体的安排/变动会在招新群通知。</div>
+    </div>
+    <div class="faq-item" style="margin-bottom:16px;">
+      <div class="faq-question" onclick="toggleFaq(this)">3.我们有考核吗？考核流程是怎样的呀？</div>
+      <div class="faq-ans" style="display:none; padding:10px 12px; margin-top:6px; font-size:17px; background-color:rgba(160, 210, 255, 0.55); border-radius:8px;">嗯，我们一共有一轮笔试和两轮面试。权衡技术、经验和学习能力，第一轮是一些视野性的题目，淘汰率并不高。第二轮单独面试，根据你的笔试提出技术相关的问题、兴趣爱好、个人看法。最后一轮群面，首先问及同时配上的问题，其次也会向你提出各种奇怪的问题，这一轮中许多题目其实并不难，也无标准答案，重在考察同学们在压力下的逻辑思维。全部通过成为预备成员。</div>
+    </div>
+    <div class="faq-item" style="margin-bottom:16px;">
+      <div class="faq-question" onclick="toggleFaq(this)">4.考核是怎样的形式？</div>
+      <div class="faq-ans" style="display:none; padding:10px 12px; margin-top:6px; font-size:17px; background-color:rgba(160, 210, 255, 0.55); border-radius:8px;">在考核期间每个人会拥有一位“长者”带你入门，学习技术与知识，交流经验与想法。完成每周的新人任务后再进行一次考核筛选，后就可以成为Geek组正式成员啦！在考核期必须满足每周30个小时在实验室哦，所以考核期也不可以懈怠哦！</div>
+    </div>
+    <div class="faq-item" style="margin-bottom:16px;">
+      <div class="faq-question" onclick="toggleFaq(this)">5.进入Geek组之后都有什么福利呢？</div>
+      <div class="faq-ans" style="display:none; padding:10px 12px; margin-top:6px; font-size:17px; background-color:rgba(160, 210, 255, 0.55); border-radius:8px;">一对一的新人指引，每一个成员都会有一个mentor带你初入门道，与你一同成长，组内管理较宽松，在尊重其他人的前提下可以尽情发挥自己的个性。打破平淡，与同样疯狂的人把疯狂的idea实现，磨砺韧性、培养思维、成就梦想。Lab设备/网络资源很充足，闲暇之余也有组织活动。更有许多的故事等你来听~</div>
+    </div>
+    <div class="faq-item" style="margin-bottom:16px;">
+      <div class="faq-question" onclick="toggleFaq(this)">6.进入团队会影响我的日常学习吗？</div>
+      <div class="faq-ans" style="display:none; padding:10px 12px; margin-top:6px; font-size:17px; background-color:rgba(160, 210, 255, 0.55); border-radius:8px;">你要知道大学是一个可以自由安排自己生活的地方，如果你想要在上课之余充实自己、激励自己，最好的方法就是和比自己更优秀的人在一起。团队不缺优秀的人，而我们也期待同样优秀的你，让我们一起前进！小组里也有不少保研，考研的前辈们，大部分都能找到一个平衡点，而且团队的经历对你日后读研，工作都有大裨益。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">7.老师以及学长学姐们的期望是什么？</div>
+      <div class="faq-ans" style="display:none; padding:10px 12px; margin-top:6px; font-size:17px; background-color:rgba(160, 210, 255, 0.55); border-radius:8px;">我们希望你有很强的自学能力，时时关注新事物、新技术，喜欢挑战，逻辑性强，善于和各种文化的人合作。“每个人都可以做自己想做的事情，每个人的方向不一样。如果你想做产品或者有不错的 idea，那么就可以找志同道合的人一起合作。”</div>
+    </div>
+  </div>
+  <!-- 左下角装饰 -->
+  <img src="images/decoration_Decoration.png" alt="角落装饰" style="
+    position:absolute;
+    bottom:-10px;
+    left:-10px;
+    width:120px;
+    z-index:2;
+    pointer-events:none;
+    transform: rotate(180deg);
+  ">
+</section>
+<script>
+function toggleFaq(el) {
+  const ans = el.nextElementSibling;
+  ans.style.display = ans.style.display === "none" ? "block" : "none";
+}
+</script>
+<!-- 右下角回到顶部按钮 -->
+<div onclick="window.scrollTo({top: 0, behavior: 'smooth'})" style="
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #42a5f5;
+  color: #fff;
+  font-size: 24px;
+  line-height: 52px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(66, 165, 245, 0.45);
+  z-index: 9999;
+  user-select: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+"
+onmouseover="this.style.transform='scale(1.08)'; this.style.background='#1e88e5'"
+onmouseout="this.style.transform='scale(1)'; this.style.background='#42a5f5'">
+  ↑
+</div>
+
+</body>
+</html>
